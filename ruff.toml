@@ -1,0 +1,10 @@
+exclude = [".venv", "build", "dist", ".pytest_cache"]
+line-length = 100
+
+[lint]
+select = ["F"]
+ignore = []
+
+[lint.per-file-ignores]
+"i18n.py" = ["F821"]
+"scripts/sync_logo_assets.py" = ["F401"]

@@ -1,0 +1,34 @@
+{
+  "base_url": "https://yypcapp.com",
+  "product_path": "/products/yy-toolkit/",
+  "default_locale": "en",
+  "locale_path_prefix": {
+    "cs": "cs",
+    "de": "de",
+    "en": "",
+    "es": "es",
+    "fi": "fi",
+    "fr": "fr",
+    "it": "it",
+    "ja": "ja",
+    "ko": "ko",
+    "nl": "nl",
+    "pl": "pl",
+    "pt-BR": "pt-BR",
+    "ro": "ro",
+    "ru": "ru",
+    "sv": "sv",
+    "zh-CN": "zh-CN",
+    "zh-TW": "zh-TW"
+  },
+  "sections": {
+    "overview": "overview",
+    "ui-languages": "ui-languages",
+    "windows-update": "windows-update",
+    "antivirus": "antivirus",
+    "network-cloud": "network-cloud",
+    "users": "users",
+    "repair-tools": "repair-tools",
+    "download": "download"
+  }
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" style="background-color:#0f172a">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>—</title>
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+  <header class="win-chrome" id="win-chrome">
+    <div class="win-chrome__drag pywebview-drag-region">
+      <span class="win-chrome__dot" aria-hidden="true"></span>
+      <span id="win-title" class="win-chrome__title">—</span>
+    </div>
+    <div class="win-chrome__controls">
+      <button type="button" class="win-chrome__btn" data-win="minimize" id="win-minimize" title="—" aria-label="—">&#8722;</button>
+      <button type="button" class="win-chrome__btn" data-win="toggle_maximize" id="win-maximize" title="—" aria-label="—">&#9633;</button>
+      <button type="button" class="win-chrome__btn win-chrome__btn--close" data-win="close" id="win-close" title="—" aria-label="—">&#10005;</button>
+    </div>
+  </header>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero__inner">
+        <div class="brand" id="brand-block">
+          <div class="brand__logo-wrap" id="logo-wrap">
+            <img id="brand-logo" class="brand__logo" alt="" hidden />
+            <div id="logo-fallback" class="brand__fallback" hidden></div>
+          </div>
+          <div class="brand__text" id="brand-text" hidden>
+            <h1 id="brand-title" class="brand__title">—</h1>
+          </div>
+        </div>
+        <div class="hero__meta">
+          <button type="button" class="hero__about" id="about-btn">—</button>
+          <div class="lang">
+            <label id="lang-label" for="lang-select">—</label>
+            <select id="lang-select"></select>
+          </div>
+        </div>
+      </div>
+      <div class="hero__glow" aria-hidden="true"></div>
+    </header>
+
+    <main class="main">
+      <section class="toast" id="message" role="status">—</section>
+      <section class="panel panel--status">
+        <div class="panel__head"><h2 id="status-title">—</h2></div>
+        <div class="status-grid" id="status-grid"></div>
+      </section>
+      <section class="panel panel--actions">
+        <div class="panel__head"><h2 id="actions-title">—</h2></div>
+        <nav class="tabs" id="tabs" role="tablist"></nav>
+        <div class="tab-panels" id="tab-panels"></div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer" hidden>
+      <a id="footer-link" class="footer__cta" href="#" target="_blank" rel="noopener" hidden></a>
+    </footer>
+  </div>
+
+  <div id="overlay" class="overlay" hidden>
+    <div class="overlay__card">
+      <div class="spinner" aria-hidden="true"></div>
+      <p id="overlay-text">—</p>
+    </div>
+  </div>
+
+  <div id="about-modal" class="about-modal" hidden role="dialog" aria-modal="true" aria-labelledby="about-modal-title">
+    <div class="about-modal__backdrop" data-about-close tabindex="-1"></div>
+    <div class="about-modal__panel">
+      <button type="button" class="about-modal__dismiss" data-about-close id="about-modal-x" aria-label="—">&#10005;</button>
+      <div class="about-modal__hero">
+        <div class="about-modal__logo-wrap" id="about-modal-logo-wrap">
+          <img id="about-modal-logo" class="about-modal__logo" alt="" hidden />
+          <span id="about-modal-logo-fallback" class="about-modal__logo-fallback" hidden></span>
+        </div>
+        <div class="about-modal__titles">
+          <h2 id="about-modal-title" class="about-modal__title">—</h2>
+          <p id="about-modal-tagline" class="about-modal__tagline">—</p>
+        </div>
+      </div>
+      <div id="about-modal-body" class="about-modal__body"></div>
+      <div class="about-modal__actions">
+        <a id="about-modal-website" class="about-modal__btn about-modal__btn--ghost" href="#" target="_blank" rel="noopener" hidden></a>
+        <button type="button" class="about-modal__btn about-modal__btn--primary" data-about-close id="about-modal-close-btn">—</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="app-dialog" class="about-modal app-dialog" hidden role="dialog" aria-modal="true" aria-labelledby="app-dialog-title">
+    <div class="about-modal__backdrop" data-dialog-dismiss tabindex="-1"></div>
+    <div class="about-modal__panel app-dialog__panel">
+      <h2 id="app-dialog-title" class="about-modal__title app-dialog__title"></h2>
+      <div id="app-dialog-body" class="about-modal__body app-dialog__body"></div>
+      <div id="app-dialog-actions" class="about-modal__actions app-dialog__actions"></div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
